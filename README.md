@@ -2,9 +2,9 @@
 
 An open-source DIY alarm clock based on an affordable yellow **ESP32-S3** board with a built-in **1.9" display**, featuring Wi-Fi time synchronization, RGB LED lighting, customizable alarm text and ringtones, a web interface for full configuration, and quick physical controls on top.
 
-> **3D Printed Case (MakerWorld):** [Add your MakerWorld link here]
-
 ![Sveglia32 Preview](images/preview.jpg)
+
+> **3D Printed Case (MakerWorld):** [Add your MakerWorld link here]
 
 ---
 
