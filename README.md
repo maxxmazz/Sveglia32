@@ -4,7 +4,7 @@ An open-source DIY alarm clock based on an affordable yellow **ESP32-S3** board 
 
 ![Sveglia32 Preview](images/preview.jpg)
 
-> **3D Printed Case (MakerWorld):** [Add your MakerWorld link here]
+> **3D Printed Case (MakerWorld):** Coming Soon <!-- [Add your MakerWorld link here] -->
 
 ---
 
@@ -28,7 +28,8 @@ An open-source DIY alarm clock based on an affordable yellow **ESP32-S3** board 
 ### Documentation
 * 📘 [Operating Instructions (PDF)](docs/Sveglia32_Istruzioni_Funzionamento.pdf)
 * 🛠️ [Assembly Guide with Photos (PDF)](docs/Sveglia32_Guida_Assemblaggio.pdf)
-* 🖨️ 3D printable files (`.3mf` / Bambu Studio profiles): available on [MakerWorld](#) *(replace `#` with your model URL)*.
+<!-- * 🖨️ 3D printable files (`.3mf` / Bambu Studio profiles): available on [MakerWorld](#) *(replace `#` with your model URL)*. -->
+* 🖨️ 3D printable files (`.3mf` / Bambu Studio profiles): available on [MakerWorld] Coming Soon.
 
 ### License
 This project is copyright (c) 2026 **Massimo Mazzocca** and licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**.
@@ -59,7 +60,8 @@ Una sveglia fai-da-te open-source basata su una scheda economica gialla **ESP32-
 ### Documentazione
 * 📘 [Istruzioni di funzionamento (PDF)](docs/Sveglia32_Istruzioni_Funzionamento.pdf)
 * 🛠️ [Guida di assemblaggio con foto (PDF)](docs/Sveglia32_Guida_Assemblaggio.pdf)
-* 🖨️ File per la stampa 3D (`.3mf` / profili Bambu Studio): disponibili su [MakerWorld](#) *(sostituisci `#` con il link del modello)*.
+<!-- * 🖨️ File per la stampa 3D (`.3mf` / profili Bambu Studio): disponibili su [MakerWorld](#) *(sostituisci `#` con il link del modello)*. -->
+* 🖨️ File per la stampa 3D (`.3mf` / profili Bambu Studio): disponibili su [MakerWorld] Coming Soon.
 
 ### Licenza
 Questo progetto è di proprietà di **Massimo Mazzocca** (2026) ed è rilasciato sotto licenza **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
