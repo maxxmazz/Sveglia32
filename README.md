@@ -1,8 +1,11 @@
-# WiFi Clock with Alarm and RGB LED Light
+# Sveglia32
+## WiFi Clock with Alarm and RGB LED Light
 
 *[Leggi in italiano](README.it.md)*
 
 A WiFi clock for the **ESP32-S3** with a 1.9" colour screen, an alarm with five ringtones, an RGB LED light and an automatic night mode. Everything is configured from a built-in web page (no app, no cloud) and the most used functions are also available through two touch buttons. The 3D-printable case is published on [MakerWorld](#) *(add the link)*.
+
+![Sveglia32 Preview](images/preview.jpg)
 
 ## Features
 
@@ -82,7 +85,7 @@ Long press ≈ 0.8 s. After 30 s without touching, the setup exits without savin
 
 ## Documentation
 
-Operating instructions in A5 PDF format: [English](docs/WiFi_Clock_Instructions_EN_A5.pdf) · [Italiano](docs/Orologio_WiFi_Istruzioni_IT_A5.pdf).
+Operating instructions in A5 PDF format: [English](docs/Sveglia32_Instructions_EN_A5.pdf) · [Italiano](docs/Sveglia32_Istruzioni_IT_A5.pdf).
 
 ## 3D-printed case
 
@@ -96,4 +99,6 @@ STL/3MF files and print settings on [MakerWorld](#) *(add the link)*.
 
 ## License
 
-*(choose a license, e.g. MIT, and add a LICENSE file)*
+This project is copyright (c) 2026 **Massimo Mazzocca** and licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**.
+
+You are free to share and adapt the files for personal use as long as you give appropriate credit, share derivatives under the same license, and **do not use them for commercial purposes without explicit authorization from the author**. See the [LICENSE](LICENSE) file for details.
