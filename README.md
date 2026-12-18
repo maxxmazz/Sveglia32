@@ -1,5 +1,5 @@
 # Sveglia32
-## WiFi Clock with Alarm and RGB LED Light
+### WiFi Clock with Alarm and RGB LED Light
 
 *[Leggi in italiano](README.it.md)*
 
