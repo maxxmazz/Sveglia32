@@ -1,6 +1,6 @@
 # Sveglia32
 
-[![Birraware - Offrimi una birra](docs/birraware-it.svg)](https://www.paypal.me/YOUR_USERNAME)
+[![Birraware - Offrimi una birra](docs/birraware-it.svg)](https://www.paypal.me/maxmazz)
  
 **Birraware:** usalo, modificalo, condividilo. Se un giorno ci incontriamo e questo progetto ti è stato utile, offrimi una birra — oppure clicca sul boccale e mandamela con PayPal.🍻
 
