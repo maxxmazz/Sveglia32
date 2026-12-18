@@ -5,6 +5,8 @@
 
 Un orologio WiFi per **ESP32-S3** con schermo a colori da 1,9", sveglia con cinque suonerie, luce LED RGB e modalità notte automatica. Si configura tutto da una pagina web integrata (senza app e senza cloud) e le funzioni più usate si comandano anche con due tasti touch. Il case stampabile in 3D è pubblicato su [MakerWorld](#) *(aggiungi il link)*.
 
+![Sveglia32 Preview](images/preview.jpg)
+
 ## Caratteristiche
 
 ### Orologio e schermo
