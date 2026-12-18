@@ -1,4 +1,5 @@
-# Orologio WiFi con sveglia e luce LED RGB
+# Sveglia32
+### Orologio WiFi con sveglia e luce LED RGB
 
 *[Read in English](README.md)*
 
@@ -82,7 +83,7 @@ Tocco lungo ≈ 0,8 s. Dopo 30 s senza toccare, l'impostazione esce senza salvar
 
 ## Documentazione
 
-Istruzioni di funzionamento in PDF formato A5: [Italiano](docs/Orologio_WiFi_Istruzioni_IT_A5.pdf) · [English](docs/WiFi_Clock_Instructions_EN_A5.pdf).
+Istruzioni di funzionamento in PDF formato A5: [Italiano](docs/Sveglia32_Istruzioni_IT_A5.pdf) · [English](docs/Sveglia32_Instructions_EN_A5.pdf).
 
 ## Case stampato in 3D
 
@@ -96,4 +97,6 @@ File STL/3MF e impostazioni di stampa su [MakerWorld](#) *(aggiungi il link)*.
 
 ## Licenza
 
-*(scegli una licenza, per esempio MIT, e aggiungi un file LICENSE)*
+Questo progetto è di proprietà di **Massimo Mazzocca** (2026) ed è rilasciato sotto licenza **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
+
+Sei libero di condividere e modificare i file per uso personale citando l'autore originale e condividendo eventuali modifiche con la stessa licenza. **Qualsiasi utilizzo commerciale richiede l'autorizzazione esplicita dell'autore.** Per i dettagli consulta il file [LICENSE](LICENSE).
