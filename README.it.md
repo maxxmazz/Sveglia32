@@ -1,7 +1,12 @@
 # Sveglia32
-### Orologio WiFi con sveglia e luce LED RGB
+
+[![Birraware - Offrimi una birra](docs/birraware-it.svg)](https://www.paypal.me/YOUR_USERNAME)
+ 
+**Birraware:** usalo, modificalo, condividilo. Se un giorno ci incontriamo e questo progetto ti è stato utile, offrimi una birra — oppure clicca sul boccale e mandamela con PayPal.
 
 *[Read in English](README.md)*
+
+### Orologio WiFi con sveglia e luce LED RGB
 
 Un orologio WiFi per **ESP32-S3** con schermo a colori da 1,9", sveglia con cinque suonerie, luce LED RGB e modalità notte automatica. Si configura tutto da una pagina web integrata (senza app e senza cloud) e le funzioni più usate si comandano anche con due tasti touch. Il case stampabile in 3D è pubblicato su [MakerWorld](#) *(aggiungi il link)*.
 
@@ -99,6 +104,4 @@ File STL/3MF e impostazioni di stampa su [MakerWorld](#) *(aggiungi il link)*.
 
 ## Licenza
 
-Questo progetto è di proprietà di **Massimo Mazzocca** (2026) ed è rilasciato sotto licenza **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
-
-Sei libero di condividere e modificare i file per uso personale citando l'autore originale e condividendo eventuali modifiche con la stessa licenza. **Qualsiasi utilizzo commerciale richiede l'autorizzazione esplicita dell'autore.** Per i dettagli consulta il file [LICENSE](LICENSE).
+**Birraware** ("Beerware", Revisione 42) — vedi [LICENSE](LICENSE). Vale per il codice di questo progetto; i font e le librerie mantengono le loro licenze.
