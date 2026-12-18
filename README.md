@@ -1,6 +1,10 @@
 # Sveglia32
 ### WiFi Clock with Alarm and RGB LED Light
 
+[![Beerware - Buy me a beer](docs/beerware-en.svg)](https://www.paypal.me/YOUR_USERNAME)
+ 
+**Beerware:** use it, change it, share it. If we ever meet and this project was worth it, buy me a beer — or click the mug and send me one over PayPal. 🍻
+
 *[Leggi in italiano](README.it.md)*
 
 A WiFi clock for the **ESP32-S3** with a 1.9" colour screen, an alarm with five ringtones, an RGB LED light and an automatic night mode. Everything is configured from a built-in web page (no app, no cloud) and the most used functions are also available through two touch buttons. The 3D-printable case is published on [MakerWorld](#) *(add the link)*.
@@ -99,6 +103,4 @@ STL/3MF files and print settings on [MakerWorld](#) *(add the link)*.
 
 ## License
 
-This project is copyright (c) 2026 **Massimo Mazzocca** and licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**.
-
-You are free to share and adapt the files for personal use as long as you give appropriate credit, share derivatives under the same license, and **do not use them for commercial purposes without explicit authorization from the author**. See the [LICENSE](LICENSE) file for details.
+**Beerware** (Revision 42) — see [LICENSE](LICENSE). It covers the code of this project; the fonts and the libraries keep their own licenses.
