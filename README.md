@@ -1,6 +1,6 @@
 # Sveglia32
 
-[![Beerware - Buy me a beer](docs/beerware-en.svg)](https://www.paypal.me/maxmazz)
+<a href="https://www.paypal.me/YOUR_USERNAME"><img align="left" src="docs/beerware-en.svg" alt="Beerware - Buy me a beer" width="230"></a>
  
 **Beerware:** use it, change it, share it. If we ever meet and this project was worth it, buy me a beer — or click the mug and send me one over PayPal. 🍻
 
