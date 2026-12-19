@@ -1,9 +1,11 @@
 # Sveglia32
 *[Leggi in italiano](README.it.md)*
 
+
 <a href="https://www.paypal.me/YOUR_USERNAME"><img align="left" src="docs/beerware-en.svg" alt="Beerware - Buy me a beer" width="230"></a>
  
 **Beerware:** use it, change it, share it. If we ever meet and this project was worth it, buy me a beer — or click the mug and send me one over PayPal. 🍻
+
 
 ### WiFi Clock with Alarm and RGB LED Light
 
