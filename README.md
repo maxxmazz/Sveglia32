@@ -6,6 +6,7 @@
  
 **Beerware:** use it, change it, share it. If we ever meet and this project was worth it, buy me a beer — or click the mug and send me one over PayPal. 🍻
 
+<br clear="left">
 
 ### WiFi Clock with Alarm and RGB LED Light
 
