@@ -1,10 +1,11 @@
 # Sveglia32
-
-[![Birraware - Offrimi una birra](docs/birraware-it.svg)](https://www.paypal.me/maxmazz)
- 
-**Birraware:** usalo, modificalo, condividilo. Se un giorno ci incontriamo e questo progetto ti è stato utile, offrimi una birra — oppure clicca sul boccale e mandamela con PayPal.🍻
-
 *[Read in English](README.md)*
+
+<a href="https://www.paypal.me/YOUR_USERNAME"><img align="left" src="docs/birraware-it.svg" alt="Birraware - Offrimi una birra" width="230"></a>
+ 
+**Birraware:** usalo, modificalo, condividilo. Se un giorno ci incontriamo e questo progetto ti è stato utile, offrimi una birra — oppure clicca sul boccale e mandamela con PayPal. 🍻
+ 
+<br clear="left">
 
 ### Orologio WiFi con sveglia e luce LED RGB
 
