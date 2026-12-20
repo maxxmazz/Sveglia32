@@ -96,7 +96,7 @@ Operating instructions in A5 PDF format: [English](docs/Sveglia32_Instructions_E
 
 ## 3D-printed case
 
-STL/3MF files and print settings on [MakerWorld](#) *(add the link)*.
+STL/3MF files and print settings on [MakerWorld](https://makerworld.com/it/models/3869913-sveglia32#profileId-4480157) *(add the link)*.
 
 ## Notes and credits
 
