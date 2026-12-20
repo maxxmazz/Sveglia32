@@ -1,7 +1,7 @@
 # Sveglia32
 *[Read in English](README.md)*
 
-<a href="https://www.paypal.me/YOUR_USERNAME"><img align="left" src="docs/birraware-it.svg" alt="Birraware - Offrimi una birra" width="230"></a>
+<a href="https://www.paypal.me/YOUR_USERNAME"><img align="left" src="images/birraware-it.svg" alt="Birraware - Offrimi una birra" width="230"></a>
  
 **Birraware:** usalo, modificalo, condividilo. Se un giorno ci incontriamo e questo progetto ti è stato utile, offrimi una birra — oppure clicca sul boccale e mandamela con PayPal. 🍻
  
