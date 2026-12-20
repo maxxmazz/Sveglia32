@@ -10,7 +10,7 @@
 
 ### WiFi Clock with Alarm and RGB LED Light
 
-A WiFi clock for the **ESP32-S3** with a 1.9" colour screen, an alarm with five ringtones, an RGB LED light and an automatic night mode. Everything is configured from a built-in web page (no app, no cloud) and the most used functions are also available through two touch buttons. The 3D-printable case is published on [MakerWorld](#) *(add the link)*.
+A WiFi clock for the **ESP32-S3** with a 1.9" colour screen, an alarm with five ringtones, an RGB LED light and an automatic night mode. Everything is configured from a built-in web page (no app, no cloud) and the most used functions are also available through two touch buttons. The 3D-printable case is published on [MakerWorld](https://makerworld.com/it/models/3869913-sveglia32#profileId-4480157).
 
 ![Sveglia32 Preview](images/preview.jpg)
 
@@ -96,7 +96,7 @@ Operating instructions in A5 PDF format: [English](docs/Sveglia32_Instructions_E
 
 ## 3D-printed case
 
-STL/3MF files and print settings on [MakerWorld](https://makerworld.com/it/models/3869913-sveglia32#profileId-4480157) *(add the link)*.
+STL/3MF files and print settings on [MakerWorld](https://makerworld.com/it/models/3869913-sveglia32#profileId-4480157).
 
 ## Notes and credits
 
