@@ -9,7 +9,7 @@
 
 ### Orologio WiFi con sveglia e luce LED RGB
 
-Un orologio WiFi per **ESP32-S3** con schermo a colori da 1,9", sveglia con cinque suonerie, luce LED RGB e modalità notte automatica. Si configura tutto da una pagina web integrata (senza app e senza cloud) e le funzioni più usate si comandano anche con due tasti touch. Il case stampabile in 3D è pubblicato su [MakerWorld](#) *(aggiungi il link)*.
+Un orologio WiFi per **ESP32-S3** con schermo a colori da 1,9", sveglia con cinque suonerie, luce LED RGB e modalità notte automatica. Si configura tutto da una pagina web integrata (senza app e senza cloud) e le funzioni più usate si comandano anche con due tasti touch. Il case stampabile in 3D è pubblicato su [MakerWorld](https://makerworld.com/it/models/3869913-sveglia32#profileId-4480157).
 
 ![Sveglia32 Preview](images/preview.jpg)
 
@@ -95,7 +95,7 @@ Istruzioni di funzionamento in PDF formato A5: [Italiano](docs/Sveglia32_Istruzi
 
 ## Case stampato in 3D
 
-File STL/3MF e impostazioni di stampa su [MakerWorld](#) *(aggiungi il link)*.
+File STL/3MF e impostazioni di stampa su [MakerWorld](https://makerworld.com/it/models/3869913-sveglia32#profileId-4480157).
 
 ## Note e crediti
 
